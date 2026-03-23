@@ -1,0 +1,45 @@
+STUDENT GRADE CALCULATOR - RESULTS
+==================================================
+
+Name    : Alice Johnson
+Math    : 95.0
+Science : 88.0
+English : 91.0
+Average : 91.3
+Grade   : A
+Comment : Excellent! Keep up the great work!
+----------------------------------------
+Name    : Bob Smith
+Math    : 72.0
+Science : 65.0
+English : 70.0
+Average : 69.0
+Grade   : D
+Comment : Needs Improvement. Please study more.
+----------------------------------------
+Name    : Charlie Brown
+Math    : 55.0
+Science : 60.0
+English : 58.0
+Average : 57.7
+Grade   : F
+Comment : Failed. Please seek help from teacher.
+----------------------------------------
+Name    : Diana Prince
+Math    : 83.0
+Science : 79.0
+English : 85.0
+Average : 82.3
+Grade   : B
+Comment : Very Good! You're doing well.
+----------------------------------------
+Name    : Edward King
+Math    : 45.0
+Science : 50.0
+English : 40.0
+Average : 45.0
+Grade   : F
+Comment : Failed. Please seek help from teacher.
+----------------------------------------
+
+Class Average : 69.1
